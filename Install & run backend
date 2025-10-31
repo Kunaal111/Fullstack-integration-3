@@ -1,0 +1,6 @@
+mkdir chat-backend
+cd chat-backend
+# copy package.json & server.js into this folder
+npm install
+node server.js
+# or: npm start
